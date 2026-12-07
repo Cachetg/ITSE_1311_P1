@@ -187,13 +187,13 @@ footer a{
 
 /* Responsive design */
 
-@media screen and (max-width: 700px){
+@media screen and (max-width: 900px){
     #featured li{
         width: 46%;
     }
 }
 
-@media screen and (max-width: 400px){
+@media screen and (max-width: 900px){
     #featured li{
         width: 92%;
     }
